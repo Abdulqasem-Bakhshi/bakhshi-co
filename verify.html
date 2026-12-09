@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0a1628" />
+    <title>Certificate Verification | Bakhshi & Co™</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" href="assets/design/favicon.png" />
+  </head>
+  <body class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Bakhshi and Co home"
+        ><img
+          src="assets/design/Logo.png"
+          alt="Bakhshi &amp; Co Logo"
+          class="brand-logo"
+      /></a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html#about">About</a
+        ><a href="statistics.html">Statistics</a
+        ><a href="index.html#resources">Resources</a
+        ><a href="legal.html">Legal</a
+        ><a class="nav-cta" href="verify.html">Verify a certificate ↗</a>
+      </nav>
+      <button
+        class="menu-toggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+      >
+        <span></span><span></span>
+      </button>
+    </header>
+    <main class="subpage">
+      <a class="back-link" href="index.html">← BACK TO HOME</a>
+      <h1>Certificate<br /><em>verification.</em></h1>
+      <p class="verify-intro">
+        Enter the certificate ID printed on the document. The ID will be checked
+        against the public Bakhshi & Co™ verification register.
+      </p>
+      <form class="verify-form" id="verifyForm">
+        <input
+          id="cidInput"
+          name="cid"
+          type="text"
+          placeholder="e.g. BAR-FDR-2026-001"
+          autocomplete="off"
+          autocapitalize="characters"
+          aria-label="Certificate ID"
+          required
+        />
+        <button type="submit" id="verifyButton">
+          Verify ID <span aria-hidden="true">→</span>
+        </button>
+      </form>
+      <div class="result" id="result" role="status" aria-live="polite"></div>
+      <p class="notice">
+        Verification requires an internet connection to access the published
+        register. If the register cannot be reached, try again later.
+      </p>
+    </main>
+    <footer class="site-footer sub-footer">
+      <a class="footer-brand" href="index.html" aria-label="Bakhshi and Co home"
+        ><img
+          src="assets/design/Logo.png"
+          alt="Bakhshi &amp; Co Logo"
+          class="footer-logo" /></a
+      ><span>© 2026 Bakhshi & Co™ — All rights reserved.</span
+      ><span>SIMULATED / EDUCATIONAL</span>
+    </footer>
+    <script src="script.js"></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/qrious/4.0.2/qrious.min.js"
+      defer
+    ></script>
+    <script src="verify.js" defer></script>
+  </body>
+</html>
